@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg2)"/>
+  <circle cx="200" cy="160" r="70" fill="#262626" stroke="#404040" stroke-width="2"/>
+  <path d="M110 290c25-50 155-50 180 0v70H110V290z" fill="#262626" stroke="#404040" stroke-width="2"/>
+  <text x="200" y="360" text-anchor="middle" fill="#737373" font-family="system-ui,sans-serif" font-size="12">Add profile.jpg</text>
+</svg>

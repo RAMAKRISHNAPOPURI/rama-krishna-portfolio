@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a1208"/>
+      <stop offset="0.5" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="300" y1="200" x2="300" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6b2b" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ff6b2b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <ellipse cx="300" cy="320" rx="180" ry="220" fill="url(#glow)"/>
+  <circle cx="300" cy="280" r="90" fill="#262626" stroke="#404040" stroke-width="2"/>
+  <path d="M220 420c30-60 130-60 160 0v80H220V420z" fill="#262626" stroke="#404040" stroke-width="2"/>
+  <rect x="255" y="175" width="90" height="18" rx="4" fill="#1a1a1a" stroke="#525252"/>
+  <text x="300" y="560" text-anchor="middle" fill="#737373" font-family="system-ui,sans-serif" font-size="14">Add graduation.jpg</text>
+  <text x="300" y="585" text-anchor="middle" fill="#525252" font-family="monospace" font-size="11">public/images/graduation.jpg</text>
+</svg>
